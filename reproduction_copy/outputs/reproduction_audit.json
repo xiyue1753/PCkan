@@ -1,0 +1,11 @@
+{
+  "no_training_no_api_source_audit": "PASS",
+  "source_findings": [],
+  "paper_numeric_targets": "PASS",
+  "numeric_errors": [],
+  "figure_and_trajectory_coverage": "PASS",
+  "coverage_errors": [],
+  "llm_api_called": false,
+  "training_performed": false,
+  "model_fitting_performed": false
+}

@@ -1,0 +1,7 @@
+dataset,model,parameters
+PV-6ch,FC,72088
+PV-6ch,PC-KAN,72077
+PV-7ch,FC,72232
+PV-7ch,PC-KAN,72227
+electricity,FC,122128
+electricity,PC-KAN,124007

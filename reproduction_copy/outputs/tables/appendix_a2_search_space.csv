@@ -1,0 +1,9 @@
+dimension,type,legal_range
+learning_rate,log-uniform real,"[1e-5, 0.5]"
+hidden_dim,multiple of 16,"[16, 256]"
+num_layers,integer,"{1, 2, 3}"
+out_channels,multiple of 16,"[16, 256]"
+dropout,real,"[0.0, 0.8]"
+enhancement switches,boolean,on / off
+enhancement intensities,real,"[0.01, 0.5]"
+augmentation_factor,real,"[4/3, 3.0]"

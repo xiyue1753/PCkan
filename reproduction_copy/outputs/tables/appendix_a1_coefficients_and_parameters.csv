@@ -1,0 +1,9 @@
+quantity,config,PV-6ch,PV-7ch,electricity
+B-spline coefficients,FC,0,0,0
+B-spline coefficients,SV-KAN,6,6,6
+B-spline coefficients,PC-KAN,36,42,1926
+B-spline coefficients,ConvKAN,5184,6048,277344
+Total registered trainable parameters,FC,72088,72232,122128
+Total registered trainable parameters,SV-KAN,72046,72190,122086
+Total registered trainable parameters,PC-KAN,72077,72227,124007
+Total registered trainable parameters,ConvKAN,76396,77266,355126

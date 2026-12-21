@@ -1,0 +1,46 @@
+[
+  {
+    "log_lr_mean":-2.4473062088,
+    "log_lr_sd":1.2058294404,
+    "factor_mean":1.974473236,
+    "factor_sd":0.5040011195,
+    "n_unique_site_config":411,
+    "clusters":42,
+    "r_squared":0.5809894525,
+    "interaction_coefficient":-0.0488417412,
+    "interaction_p_value_cluster":0.0023244172,
+    "conditional_factor_slopes":[
+      {
+        "lr_group":"low lr (-1 SD)",
+        "z_lr":-1.0,
+        "slope_log10_mse_per_factor_sd":0.0639001484,
+        "ci95_low":0.0096187315,
+        "ci95_high":0.1181815654,
+        "p_value":0.0261616483,
+        "approx_mse_change_pct_per_factor_sd":15.8510964447
+      },
+      {
+        "lr_group":"mean lr",
+        "z_lr":0.0,
+        "slope_log10_mse_per_factor_sd":0.0150584073,
+        "ci95_low":-0.0154518959,
+        "ci95_high":0.0455687104,
+        "p_value":0.3390355163,
+        "approx_mse_change_pct_per_factor_sd":3.5281389931
+      },
+      {
+        "lr_group":"high lr (+1 SD)",
+        "z_lr":1.0,
+        "slope_log10_mse_per_factor_sd":-0.0337833339,
+        "ci95_low":-0.0593398441,
+        "ci95_high":-0.0082268237,
+        "p_value":0.0131972073,
+        "approx_mse_change_pct_per_factor_sd":-7.4840386297
+      }
+    ],
+    "analysis_pool":"all strict replacement configurations including Manual",
+    "variable_selection_rationale":"mechanism-driven: learning rate controls optimization speed and replacement factor controls the proportion of original training samples replaced under a fixed update budget",
+    "shap_reference_note":"SHAP is retained only as a biased auxiliary reference. It is not used to claim that lr x factor is the top-ranked pair.",
+    "excluded_groups":"LLM no-Aug, DEHB"
+  }
+]

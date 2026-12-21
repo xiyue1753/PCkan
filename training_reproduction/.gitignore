@@ -1,0 +1,24 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.deepseek_api_key
+local_secrets.py
+*.key
+*.pem
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Training checkpoints and local run logs
+*.pt
+*.pth
+*.ckpt
+data/runtime/
+llm_logs/
